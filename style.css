@@ -1,0 +1,572 @@
+@font-face {
+    font-family: Vazir;
+    src: url("fonts/vazir/eot/Vazir-Bold-FD.eot");
+    src:
+        url("fonts/vazir/eot/Vazir-Bold-FD.eot?#iefix") format("FontName-opentype"),
+        url("fonts/vazir/woff/Vazir-Bold-FD.woff") format("woff"),
+        url("fonts/vazir/woff2/Vazir-Bold-FD.woff2") format("woff2"),
+        url("fonts/vazir/ttf/Vazir-Bold-FD.ttf") format("truetype");
+    font-weight: 900;
+    font-style: normal;
+}
+
+/* Medium */
+@font-face {
+    font-family: Vazir;
+    src: url("fonts/vazir/eot/Vazir-Medium-FD.eot");
+    src:
+        url("fonts/vazir/eot/Vazir-Medium-FD.eot?#iefix") format("FontName-opentype"),
+        url("fonts/vazir/woff/Vazir-Medium-FD.woff") format("woff"),
+        url("fonts/vazir/woff2/Vazir-Medium-FD.woff2") format("woff2"),
+        url("fonts/vazir/ttf/Vazir-Medium-FD.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* Light */
+@font-face {
+    font-family: Vazir;
+    src: url("fonts/vazir/eot/Vazir-Light-FD.eot");
+    src:
+        url("fonts/vazir/eot/Vazir-Light-FD.eot?#iefix") format("FontName-opentype"),
+        url("fonts/vazir/woff/Vazir-Light-FD.woff") format("woff"),
+        url("fonts/vazir/woff2/Vazir-Light-FD.woff2") format("woff2"),
+        url("fonts/vazir/ttf/Vazir-Light-FD.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+}
+
+/* Thin */
+@font-face {
+    font-family: Vazir;
+    src: url("fonts/vazir/eot/Vazir-Thin-FD.eot");
+    src:
+        url("fonts/vazir/eot/Vazir-Thin-FD.eot?#iefix") format("FontName-opentype"),
+        url("fonts/vazir/woff/Vazir-Thin-FD.woff") format("woff"),
+        url("fonts/vazir/woff2/Vazir-Thin-FD.woff2") format("woff2"),
+        url("fonts/vazir/ttf/Vazir-Thin-FD.ttf") format("truetype");
+    font-weight: 300;
+}
+
+ol,
+ul {
+    list-style: none outside none;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+html,
+body,
+div,
+span,
+applet,
+select,
+object,
+iframe,
+button,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+font,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td {
+    border: 0 none;
+    font-size: 100%;
+    margin: 0;
+    outline: 0 none;
+    padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+}
+
+body {
+    font-family: Vazir;
+}
+
+a {
+    cursor: pointer;
+}
+
+header {
+    margin-top: 40px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header nav {
+    width: 633px;
+    display: flex;
+    justify-content: space-between;
+}
+
+header nav a {
+    font-weight: 900;
+    font-size: 18px;
+}
+
+header button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding-top: 10px;
+}
+
+
+header nav .salam {
+    color: rgba(0, 119, 186, 1);
+
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+header nav a {
+    color: black;
+}
+
+header .siu {
+    display: none;
+}
+
+
+.badane .other {
+    width: calc(100% - 200px);
+    height: 179px;
+    background-color: #F8F9FD;
+    border-radius: 35px;
+    display: flex;
+    align-items: flex-end;
+    padding-left: 100px;
+    padding-right: 100px;
+    justify-content: space-between;
+
+}
+
+.badane {
+    margin-top: 64px;
+}
+
+.badane .other .content .hard h3 {
+    color: rgba(158, 158, 158, 1);
+    font-size: 21px;
+    font-weight: 900;
+}
+
+.badane .other .content .normal h3 {
+    font-size: 21px;
+    font-weight: 900;
+    padding-right: 5px;
+}
+
+.badane .other .nemidonam h1 {
+    font-weight: 900;
+    font-size: 34px;
+    margin-bottom: 20px;
+    padding-left: 25px;
+}
+
+.badane .other .content {
+    display: flex;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+.badane2 .other .matn .city h1 {
+    color: rgba(223, 79, 140, 1);
+    font-weight: 900;
+    font-size: 29px;
+}
+
+.badane2 .other .matn .amlak h2 {
+    font-weight: 500;
+    font-size: 29px;
+    padding-right: 45px;
+}
+
+.badane2 .other .matn {
+    display: flex;
+}
+
+.badane2 .other {
+    display: flex;
+    justify-content: space-between;
+}
+
+.badane2 {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.badane2 {
+    margin-top: 70px;
+}
+
+.badane2 .other .select .nemidonam h3 {
+    color: rgba(114, 114, 114, 1);
+    font-size: 19px;
+}
+
+.badane2 .other .select .nemidonam {
+    padding-top: 10px;
+}
+
+.badane2 .other .select {
+    width: 352px;
+    height: 43px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.badane2 .other .select .midonam {
+    display: flex;
+}
+
+.badane2 .other .select .midonam select {
+    width: 171px;
+    height: 43px;
+    background-color: white;
+    border-radius: 6px;
+    border: 1px solid gray;
+    font-family: Vazir;
+    font-weight: 500;
+    font-size: 17px;
+}
+
+
+.badane3 {
+    margin-top: 80px;
+}
+
+.badane3 .cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.badane3 .cards .card {
+    border-radius: 31px;
+    border: 1px solid rgb(199, 199, 199);
+    padding: 10px;
+}
+
+.badane3 .cards .card .img-home {
+    width: 100%;
+}
+
+.badane3 .cards .card .img-home img {
+    width: 100%;
+}
+
+
+.badane3 .lol .matn {
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+.badane3 .location {
+    display: flex;
+    justify-content: space-between;
+    width: 282px;
+}
+
+.badane3 .matn a {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+
+.badane3 .hard {
+    display: flex;
+}
+
+.badane3 .matn2 {
+    padding-top: 20px;
+}
+
+.badane3 .matn2 {
+    color: rgba(116, 115, 115, 1);
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.badane4 .other .salam a {
+    width: 53px;
+    height: 53px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border: 2px solid rgba(167, 162, 162, 0.219);
+}
+
+.badane4 .other .salam a {
+    color: rgba(64, 123, 255, 1);
+
+}
+
+.badane4 .other .salam1 a {
+    background-color: rgba(64, 123, 255, 1);
+    width: 53px;
+    height: 53px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid rgba(167, 162, 162, 0.219);
+}
+
+.badane4 .other .salam2 a {
+    background-color: rgba(64, 123, 255, 1);
+    width: 53px;
+    height: 53px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid rgba(167, 162, 162, 0.219);
+}
+
+.badane4 .other {
+    display: flex;
+    justify-content: space-between;
+    width: 370px;
+    height: 58px;
+}
+
+.badane4 {
+    margin-top: 70px;
+    display: flex;
+    justify-content: center;
+}
+
+.badane5 {
+    margin-top: 120px;
+}
+
+.badane5 .Paiin {
+    background-color: #e0f4ff85;
+    border-radius: 91px 91px 0 0;
+    width: 100%;
+    height: 509px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.badane5 .Paiin .Khodafez .Khob h1 {
+    font-weight: 900;
+    font-size: 18px;
+    margin-bottom: 27px;
+}
+
+.badane5 .Paiin .Khodafez .Ajab {
+    color: rgba(153, 153, 153, 1);
+}
+
+.badane5 .Paiin .Khodafez .Ajibe {
+    color: rgba(153, 153, 153, 1);
+}
+
+.badane5 .Paiin .Khodafez .Number2 {
+    margin-top: 50px;
+    color: rgba(153, 153, 153, 1);
+}
+
+.badane5 .Paiin .Dobare .Mard h1 {
+    font-weight: 900;
+    font-size: 18px;
+}
+
+.badane5 .Paiin .Dobare .Nemidonam {
+    display: flex;
+    justify-content: space-between;
+    width: 126px;
+    margin-top: 20px
+}
+
+.badane5 .Paiin .Dobare .Nemidonam button {
+    background-color: white;
+    background: none;
+    cursor: pointer;
+    border: none;
+}
+
+
+.badane5 .Paiin .Dobare .Ahang {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    padding-left: 20px;
+}
+
+.badane5 .Paiin .Limo {
+    padding-bottom: 100px;
+}
+
+.badane5 .Paiin .Dobare .Ahang .Matn {
+    padding-left: 20px;
+}
+
+.badane5 .Paiin .Khodafez .Salom {
+    margin-top: 50px;
+    color: rgba(153, 153, 153, 1);
+}
+
+.badane5 .Paiin .Khodafez .Joje {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(64, 123, 255, 1);
+    font-weight: 900;
+    padding-left: 50px;
+    margin-top: 20px;
+
+}
+
+.badane5 .Paiin .Limo {
+    padding-right: 50px;
+}
+
+.badane5 .Paiin .Khodafez {
+    padding-top: 100px;
+}
+
+@media (max-width: 1200px) {
+    .container {
+        max-width: 1024px;
+        margin: 0 auto;
+    }
+
+}
+
+@media (max-width: 1024px) {
+    .badane3 .cards {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .container {
+        max-width: 768px;
+        margin: 0 auto;
+    }
+
+    header nav {
+        display: none;
+    }
+
+    header button {
+        display: none;
+    }
+
+    header .siu {
+        display: flex;
+        cursor: pointer;
+    }
+    .badane5 .Limo{
+        display: none;
+    }
+    .badane5 .Khodafez{
+        padding-right: 50px;
+    }
+}
+@media (max-width: 768px) {
+     .container {
+        max-width: 425px;
+        margin: 0 auto;
+    }
+      .badane3 .cards {
+        display: grid;
+        grid-template-columns:1fr;
+        gap: 20px;
+    }
+    .badane{
+        display: none;
+    }
+    .badane2 .amlak{
+        display: none;
+    }
+     .badane2 .matn{
+        display: none;
+     }
+      .badane2 .city{
+        display: none;
+     }
+}
+@media (max-width: 425px) {
+     .container {
+        max-width: 320px;
+        margin: 0 auto;
+    }
+}
